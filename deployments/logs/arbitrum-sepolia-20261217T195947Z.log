@@ -1,0 +1,48 @@
+Despliegue Arbitrum Sepolia — 20261217T195947Z (UTC) — commit 9d134df
+› Cuenta 'deployer' (contraseña del keystore para ver su dirección)
+  Desplegador: 0x5A685864f789f24d81a8a98D3629B1FaeD820cdB
+  Saldo:       0.129439215030635724 ETH (Arbitrum Sepolia)
+  Tesorería:   0x9a7b8D002636D62d6453962dc03931FCe65512C4
+  Guardián:    0x8632F9e035DCd6a9c8FC5586B4da1bB5Eb4bfb2A
+› Tests contra el fork de Arbitrum Sepolia (mismas direcciones que el despliegue)
+No files changed, compilation skipped
+
+Ran 3 tests for test/TruekaRouter.sepoliaFork.t.sol:TruekaRouterSepoliaForkTest
+[PASS] test_SepoliaFork_PayUsdcDirect() (gas: 537187)
+[PASS] test_SepoliaFork_PayUsdcWithPermit2() (gas: 580436)
+[PASS] test_SepoliaFork_PayWithNativeEth() (gas: 563304)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 8.57s (16.15s CPU time)
+
+Ran 1 test suite in 8.57s (8.57s CPU time): 3 tests passed, 0 failed, 0 skipped (3 total tests)
+› Desplegando (contraseña del keystore para firmar)
+No files changed, compilation skipped
+Script ran successfully.
+
+== Return ==
+trueka: contract TruekaRouter 0x0c30073a039f336b3D993e488EB7920A22A710C4
+
+== Logs ==
+  TruekaRouter: 0x0c30073a039f336b3D993e488EB7920A22A710C4
+  Tesoreria:    0x9a7b8D002636D62d6453962dc03931FCe65512C4
+  Guardian:     0x8632F9e035DCd6a9c8FC5586B4da1bB5Eb4bfb2A
+  SwapRouter02: 0x101F443B4d1b059569D643917553c771E1b9663E
+  QuoterV2:     0x2779a0CC1c3e0E44D2542EC3e79e3864Ae93Ef0B
+  WETH:         0x980B62Da83eFf3D4576C647993b0c1D7faf17c73
+  chainId:      421614
+  block.number (L1 en Arbitrum): 12358175
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 421614
+
+Estimated max fee per gas: 0.040040001 gwei
+Estimated base fee per gas: 0.02002 gwei
+Estimated max priority fee per gas: 0.000000001 gwei
+
+Estimated total gas used for script: 3389934
+
+Estimated amount required: 0.000135732960749934 ETH
+
+==========================

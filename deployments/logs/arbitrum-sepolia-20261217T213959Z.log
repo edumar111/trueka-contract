@@ -1,0 +1,39 @@
+Despliegue Arbitrum Sepolia — 20261217T213959Z (UTC) — deploy-sepolia.sh --resume — commit c34c8c2 (con cambios sin commit) — forge Version: 1.10.1
+
+1/7 Configuración
+  ✓ Keystore: deployer
+  ✓ Desplegador: 0x5A685864f789f24d81a8a98D3629B1FaeD820cdB
+  ✓ Tesorería:   0x9a7b8D002636D62d6453962dc03931FCe65512C4
+  ✓ Guardián:    0x8632F9e035DCd6a9c8FC5586B4da1bB5Eb4bfb2A
+
+2/7 Red y saldo
+  ✓ RPC en Arbitrum Sepolia (421614)
+  ✓ Saldo: 0.129387314991479773 ETH
+
+3-5/7 Retomando el despliegue existente (sin tests, simulación ni transacciones nuevas)
+  ✓ TruekaRouter: 0x0c30073a039f336b3D993e488EB7920A22A710C4 (bloque 338527242)
+
+6/7 Comprobaciones en la red
+  ✓ treasury()
+  ✓ guardian()
+  ✓ swapRouter()
+  ✓ quoter()
+  ✓ weth()
+  ✓ permit2()
+  ✓ PAY_FEE_BPS() = 10 (0,10%)
+  ✓ Sin pausa
+
+7/7 Verificación del código fuente
+  Contract [src/TruekaRouter.sol:TruekaRouter] "0x0c30073a039f336b3D993e488EB7920A22A710C4" is already verified. Skipping verification.
+  Contract [TruekaRouter] "0x0c30073a039f336b3D993e488EB7920A22A710C4" is already verified. Skipping verification.
+  ✓ Arbiscan: verificado
+  ✓ Sourcify: exact_match
+  ✓ Registro en deployments/arbitrum-sepolia.json
+
+Listo
+  TruekaRouter: https://sepolia.arbiscan.io/address/0x0c30073a039f336b3D993e488EB7920A22A710C4#code
+  Frontend: actualiza TRUEKA_ARBITRUM_SEPOLIA=0x0c30073a039f336b3D993e488EB7920A22A710C4 y TRUEKA_ARBITRUM_SEPOLIA_FROM_BLOCK=338527242n
+            en frontend/src/lib/config.ts (no en .env.local: dev-fork.sh lo sobrescribe).
+  Después: revisa el contrato en Arbiscan y haz commit de deployments/ y config.ts.
+  Log: deployments/logs/arbitrum-sepolia-20261217T213959Z.log
+--- Resultado: OK

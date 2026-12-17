@@ -1,0 +1,64 @@
+name: CI
+
+permissions: {}
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    name: Foundry project
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          persist-credentials: false
+          submodules: recursive
+
+      - name: Install Foundry
+        uses: foundry-rs/foundry-toolchain@v1
+
+      - name: Show Forge version
+        run: forge --version
+
+      - name: Run Forge fmt
+        run: forge fmt --check
+
+      - name: Run Forge build
+        run: forge build --sizes
+
+      - name: Run Forge lint
+        run: forge lint src script test
+
+      # Fork tests (Arbitrum One / Sepolia) use public RPCs and are run locally: see README
+      - name: Run Forge tests (unit, fuzz, invariants)
+        run: forge test --no-match-contract Fork -vvv
+
+      - name: Coverage (src/ must stay at 100%)
+        run: |
+          forge coverage --ir-minimum --no-match-contract Fork --no-match-coverage "(test|script|mocks)" --report summary | tee coverage.txt
+          grep -E "^\| Total +\| 100\.00% .*\| 100\.00% .*\| 100\.00% .*\| 100\.00% " coverage.txt
+
+  slither:
+    name: Slither
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+        with:
+          persist-credentials: false
+          submodules: recursive
+
+      - name: Install Foundry
+        uses: foundry-rs/foundry-toolchain@v1
+
+      - name: Install Slither
+        run: pip install slither-analyzer==0.11.6
+
+      - name: Run Slither (uses slither.config.json; fails on any finding)
+        run: slither . --fail-low

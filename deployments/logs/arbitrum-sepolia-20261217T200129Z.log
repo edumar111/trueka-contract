@@ -1,0 +1,77 @@
+Despliegue Arbitrum Sepolia — 20261217T200129Z (UTC) — commit 9d134df
+› Cuenta 'deployer' (contraseña del keystore para ver su dirección)
+  Desplegador: 0x5A685864f789f24d81a8a98D3629B1FaeD820cdB
+  Saldo:       0.129439215030635724 ETH (Arbitrum Sepolia)
+  Tesorería:   0x9a7b8D002636D62d6453962dc03931FCe65512C4
+  Guardián:    0x8632F9e035DCd6a9c8FC5586B4da1bB5Eb4bfb2A
+› Tests contra el fork de Arbitrum Sepolia (mismas direcciones que el despliegue)
+No files changed, compilation skipped
+
+Ran 3 tests for test/TruekaRouter.sepoliaFork.t.sol:TruekaRouterSepoliaForkTest
+[PASS] test_SepoliaFork_PayUsdcDirect() (gas: 537199)
+[PASS] test_SepoliaFork_PayUsdcWithPermit2() (gas: 580436)
+[PASS] test_SepoliaFork_PayWithNativeEth() (gas: 563316)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 9.14s (15.56s CPU time)
+
+Ran 1 test suite in 9.14s (9.14s CPU time): 3 tests passed, 0 failed, 0 skipped (3 total tests)
+› Desplegando (contraseña del keystore para firmar)
+No files changed, compilation skipped
+Script ran successfully.
+
+== Return ==
+trueka: contract TruekaRouter 0x0c30073a039f336b3D993e488EB7920A22A710C4
+
+== Logs ==
+  TruekaRouter: 0x0c30073a039f336b3D993e488EB7920A22A710C4
+  Tesoreria:    0x9a7b8D002636D62d6453962dc03931FCe65512C4
+  Guardian:     0x8632F9e035DCd6a9c8FC5586B4da1bB5Eb4bfb2A
+  SwapRouter02: 0x101F443B4d1b059569D643917553c771E1b9663E
+  QuoterV2:     0x2779a0CC1c3e0E44D2542EC3e79e3864Ae93Ef0B
+  WETH:         0x980B62Da83eFf3D4576C647993b0c1D7faf17c73
+  chainId:      421614
+  block.number (L1 en Arbitrum): 12358183
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 421614
+
+Estimated max fee per gas: 0.040028001 gwei
+Estimated base fee per gas: 0.020014 gwei
+Estimated max priority fee per gas: 0.000000001 gwei
+
+Estimated total gas used for script: 3389934
+
+Estimated amount required: 0.000135692281541934 ETH
+
+==========================
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Deployed contracts (chain 421614):
+  TruekaRouter  0x0c30073a039f336b3D993e488EB7920A22A710C4
+
+Transactions saved to: <repo>/broadcast/Deploy.s.sol/421614/run-latest.json
+
+Sensitive values saved to: <repo>/cache/Deploy.s.sol/421614/run-latest.json
+
+› Verificando en la red
+  treasury() = 0x9a7b8D002636D62d6453962dc03931FCe65512C4 ✓
+  guardian() = 0x8632F9e035DCd6a9c8FC5586B4da1bB5Eb4bfb2A ✓
+  swapRouter() = 0x101F443B4d1b059569D643917553c771E1b9663E ✓
+  quoter() = 0x2779a0CC1c3e0E44D2542EC3e79e3864Ae93Ef0B ✓
+  weth() = 0x980B62Da83eFf3D4576C647993b0c1D7faf17c73 ✓
+  permit2() = 0x000000000022D473030F116dDEE9F6B43aC78BA3 ✓
+
+TruekaRouter en Arbitrum Sepolia: 0x0c30073a039f336b3D993e488EB7920A22A710C4
+Explorador: https://sepolia.arbiscan.io/address/0x0c30073a039f336b3D993e488EB7920A22A710C4
+
+Agrega a frontend/.env.local:
+VITE_TRUEKA_ARBITRUM_SEPOLIA=0x0c30073a039f336b3D993e488EB7920A22A710C4
+VITE_TRUEKA_ARBITRUM_SEPOLIA_FROM_BLOCK=338527242
+
+Registro: deployments/arbitrum-sepolia.json, deployments/logs/arbitrum-sepolia-20261217T200129Z.log y deployments/history/arbitrum-sepolia-20261217T200129Z.json

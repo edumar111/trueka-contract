@@ -1,0 +1,22 @@
+# Foundry
+out/
+cache/
+broadcast/
+
+# Coverage
+lcov.info
+coverage/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python (Slither, Gambit runner)
+.venv/
+__pycache__/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

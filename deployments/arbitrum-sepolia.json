@@ -1,0 +1,25 @@
+{
+  "network": "arbitrum-sepolia",
+  "chainId": 421614,
+  "truekaRouter": "0x0c30073a039f336b3D993e488EB7920A22A710C4",
+  "blockNumber": 338527242,
+  "transactionHash": "0x30b185567419a576b9fbc77aca13ab325594d710c0c27ad1f9aed2550fd5dff5",
+  "gasUsed": 2585951,
+  "deployer": "0x5A685864f789f24d81a8a98D3629B1FaeD820cdB",
+  "treasury": "0x9a7b8D002636D62d6453962dc03931FCe65512C4",
+  "guardian": "0x8632F9e035DCd6a9c8FC5586B4da1bB5Eb4bfb2A",
+  "swapRouter": "0x101F443B4d1b059569D643917553c771E1b9663E",
+  "quoter": "0x2779a0CC1c3e0E44D2542EC3e79e3864Ae93Ef0B",
+  "weth": "0x980B62Da83eFf3D4576C647993b0c1D7faf17c73",
+  "permit2": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+  "commit": "9d134dfbacdab2d54271af8edaf783e70dd71b0f",
+  "deployedAt": "20261217T200200Z",
+  "explorer": "https://sepolia.arbiscan.io/address/0x0c30073a039f336b3D993e488EB7920A22A710C4#code",
+  "log": "deployments/logs/arbitrum-sepolia-20261217T200129Z.log",
+  "lastCheckLog": "deployments/logs/arbitrum-sepolia-20261217T213959Z.log",
+  "verification": {
+    "arbiscan": "verified",
+    "sourcify": "exact_match",
+    "sourcifyUrl": "https://repo.sourcify.dev/421614/0x0c30073a039f336b3D993e488EB7920A22A710C4"
+  }
+}
